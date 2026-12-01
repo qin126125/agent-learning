@@ -1,0 +1,17 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# 教材参考章节（第三方内容，不入公开仓库）
+refs/
+
+# 运行日志与临时产物
+*.log
+trace_*.jsonl
